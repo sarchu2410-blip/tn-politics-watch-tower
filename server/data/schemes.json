@@ -1,0 +1,199 @@
+{
+  "firstSignature": {
+    "title": "Establishment of Special Women's Courts",
+    "description": "The first executive order signed by CM Vijay establishing Special Women's Courts in every district to fast-track harassment and domestic violence cases.",
+    "status": "Signed",
+    "date": "2026-05-10",
+    "orderNumber": "G.O. Ms. No. 1",
+    "summary": "Signed immediately after the swearing-in ceremony. ₹400 Cr allocated.",
+    "category": "Women Safety",
+    "evidenceId": "special_courts_06"
+  },
+  "promises": [
+    {
+      "id": "promise-1",
+      "title": "Women's Safety Corridors",
+      "description": "Establishment of dedicated safety corridors with CCTV surveillance, emergency response booths, and patrolling in all 39 districts.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-12-31",
+      "budgetAllocated": null,
+      "targetDistrict": "All 39 Districts",
+      "category": "Women Safety"
+    },
+    {
+      "id": "promise-2",
+      "title": "Women Entrepreneurship Fund",
+      "description": "₹5,000 crore fund to support women-led startups and small businesses with zero-interest loans up to ₹10 lakh.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-09-01",
+      "budgetAllocated": "₹5,000 Cr",
+      "targetDistrict": "All 39 Districts",
+      "category": "Women Empowerment"
+    },
+    {
+      "id": "promise-3",
+      "title": "Equal Pay Mandate",
+      "description": "Legislative mandate ensuring equal pay for equal work across government and private sectors in Tamil Nadu.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-08-01",
+      "budgetAllocated": null,
+      "targetDistrict": "Statewide",
+      "category": "Women Rights"
+    },
+    {
+      "id": "promise-4",
+      "title": "Free Public Transport for Women",
+      "description": "All government buses free for women across Tamil Nadu, expanding on existing schemes with better coverage.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-07-01",
+      "budgetAllocated": "₹2,200 Cr",
+      "targetDistrict": "All 39 Districts",
+      "category": "Women Welfare"
+    },
+    {
+      "id": "promise-5",
+      "title": "Women's Health Shield",
+      "description": "Free comprehensive health insurance for all women in Tamil Nadu covering maternity, cancer screening, and mental health.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-10-01",
+      "budgetAllocated": "₹3,500 Cr",
+      "targetDistrict": "All 39 Districts",
+      "category": "Women Health"
+    },
+    {
+      "id": "promise-6",
+      "title": "Digital Literacy for Rural Women",
+      "description": "Train 50 lakh rural women in digital skills including UPI, e-governance, and basic computing within 2 years.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2028-04-01",
+      "budgetAllocated": "₹800 Cr",
+      "targetDistrict": "Rural Districts Priority",
+      "category": "Women Education"
+    },
+    {
+      "id": "promise-7",
+      "title": "Childcare Centers at Workplaces",
+      "description": "Mandatory crèche facilities in all workplaces with 50+ employees, with government subsidies for smaller businesses.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2027-01-01",
+      "budgetAllocated": "₹600 Cr",
+      "targetDistrict": "Chennai, Coimbatore, Madurai, Tiruchirappalli",
+      "category": "Women Welfare"
+    },
+    {
+      "id": "promise-8",
+      "title": "Anti-Harassment Fast-Track Courts",
+      "description": "Dedicated fast-track courts for sexual harassment and domestic violence cases with 90-day resolution mandate.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-11-01",
+      "budgetAllocated": "₹400 Cr",
+      "targetDistrict": "All District HQs",
+      "category": "Women Safety"
+    },
+    {
+      "id": "promise-9",
+      "title": "Women in Police — 33% Reservation",
+      "description": "Increase women's representation in Tamil Nadu Police to 33% through accelerated recruitment drives.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2028-01-01",
+      "budgetAllocated": null,
+      "targetDistrict": "Statewide",
+      "category": "Women Empowerment"
+    },
+    {
+      "id": "promise-10",
+      "title": "Period Leave Policy",
+      "description": "Two days of paid period leave per month for all women employed in government and government-aided institutions.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-08-01",
+      "budgetAllocated": null,
+      "targetDistrict": "Statewide",
+      "category": "Women Rights"
+    },
+    {
+      "id": "promise-11",
+      "title": "Women's Self-Help Group Expansion",
+      "description": "Double the existing SHG network with new micro-enterprise training centers in every block.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2027-06-01",
+      "budgetAllocated": "₹1,500 Cr",
+      "targetDistrict": "All 39 Districts",
+      "category": "Women Empowerment"
+    },
+    {
+      "id": "promise-12",
+      "title": "Night Safety App — 'Kaavalan 2.0'",
+      "description": "AI-powered safety app with real-time tracking, SOS alerts, and automated police dispatch for women traveling at night.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2026-09-01",
+      "budgetAllocated": "₹150 Cr",
+      "targetDistrict": "All Urban Areas",
+      "category": "Women Safety"
+    },
+    {
+      "id": "promise-13",
+      "title": "Women's Political Training Academy",
+      "description": "Establish a state-funded academy to train women for active politics and local governance roles.",
+      "status": "Proposed",
+      "dateAnnounced": "2026-04-01",
+      "dateTarget": "2027-03-01",
+      "budgetAllocated": "₹200 Cr",
+      "targetDistrict": "Chennai (HQ), District Chapters",
+      "category": "Women Empowerment"
+    }
+  ],
+  "aiMinistry": {
+    "title": "Ministry of Artificial Intelligence",
+    "description": "India's first state-level Ministry of Artificial Intelligence, focusing on governance efficiency, public service delivery, and positioning Tamil Nadu as an AI hub.",
+    "status": "Proposed",
+    "dateAnnounced": "2026-04-01",
+    "keyInitiatives": [
+      "AI-powered grievance redressal system",
+      "Smart traffic management in 10 cities",
+      "AI crop advisory for farmers",
+      "Automated government document processing",
+      "AI-based healthcare diagnostics in PHCs"
+    ],
+    "budgetAllocated": "₹2,000 Cr (proposed)",
+    "targetDistrict": "Chennai (HQ), Coimbatore, Madurai (Regional Centers)",
+    "progressPhases": [
+      { "id": "phase-1", "title": "Ministry Announcement", "status": "complete", "date": "2026-04-01", "detail": "Announced in TVK Manifesto 'Pudiya Tamilagam'" },
+      { "id": "phase-2", "title": "Budget Allocation", "status": "pending", "date": null, "detail": "₹2,000 Cr proposed — awaiting first budget session" },
+      { "id": "phase-3", "title": "Secretary Appointment", "status": "pending", "date": null, "detail": "IAS officer or tech industry leader to be appointed" },
+      { "id": "phase-4", "title": "Office & Infrastructure Setup", "status": "pending", "date": null, "detail": "Chennai HQ + Coimbatore & Madurai regional centers" },
+      { "id": "phase-5", "title": "First AI Initiative Launch", "status": "pending", "date": null, "detail": "AI-powered grievance redressal system pilot" }
+    ]
+  },
+  "coalition": {
+    "majorityMark": 118,
+    "totalSeats": 234,
+    "tvkSeats": 108,
+    "shortfall": 10,
+    "stabilityScore": 78,
+    "stabilityLabel": "Stable with Allies",
+    "allies": [
+      { "party": "PMK", "seats": 5, "status": "Formal Alliance", "leader": "Anbumani Ramadoss" },
+      { "party": "MDMK", "seats": 2, "status": "Formal Alliance", "leader": "Vaiko" },
+      { "party": "VCK", "seats": 3, "status": "Formal Alliance", "leader": "Thirumavalavan" },
+      { "party": "Independents", "seats": 4, "status": "Support Letters", "leader": "Various" }
+    ],
+    "totalWithAllies": 122,
+    "events": [
+      { "date": "2026-05-05", "event": "Allied parties submit support letters to Governor", "impact": "positive" },
+      { "date": "2026-05-04", "event": "PMK confirms post-poll alliance with TVK", "impact": "positive" },
+      { "date": "2026-05-04", "event": "4 Independent MLAs pledge support to TVK", "impact": "positive" }
+    ]
+  }
+}

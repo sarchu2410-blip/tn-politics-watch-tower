@@ -1,0 +1,202 @@
+{
+  "milestones": [
+    {
+      "id": "vikravandi-maanadu",
+      "date": "2026-03-15",
+      "title": "Vikravandi Maanadu — The Turning Point",
+      "type": "major",
+      "icon": "megaphone",
+      "category": "campaign",
+      "description": "Vijay addresses a massive public rally in Vikravandi, laying out TVK's vision for a 'New Tamil Nadu.' The rally draws over 2 lakh supporters and is considered the moment TVK became a serious contender.",
+      "significance": "This maanadu is widely credited as the event that galvanized rural support for TVK across the delta districts.",
+      "subEvents": [
+        {
+          "id": "vikravandi-manifesto-tease",
+          "date": "2026-03-15",
+          "title": "Key Manifesto Points Revealed",
+          "description": "Vijay teases the '13 Promises for Women' and the Ministry of AI during his keynote address."
+        },
+        {
+          "id": "vikravandi-crowd-record",
+          "date": "2026-03-15",
+          "title": "Record Crowd Attendance",
+          "description": "Police estimates put the crowd at over 2 lakh, making it one of the largest political rallies in recent TN history."
+        }
+      ],
+      "speeches": [
+        {
+          "title": "Vikravandi Maanadu Keynote",
+          "url": "https://www.youtube.com/results?search_query=vijay+vikravandi+maanadu+2026",
+          "themes": ["Social Justice", "Anti-Corruption", "Tech-Driven Governance"]
+        }
+      ]
+    },
+    {
+      "id": "manifesto-launch",
+      "date": "2026-04-01",
+      "title": "TVK Manifesto Launch — 'Pudiya Tamilagam'",
+      "type": "major",
+      "icon": "scroll",
+      "category": "campaign",
+      "description": "TVK officially releases its election manifesto titled 'Pudiya Tamilagam' (New Tamil Nadu), featuring the 13 Promises for Women, Ministry of AI, and an anti-corruption ombudsman.",
+      "significance": "The manifesto is praised for its focus on technology and women's empowerment, distinguishing TVK from traditional parties.",
+      "subEvents": [
+        {
+          "id": "13-promises-detail",
+          "date": "2026-04-01",
+          "title": "13 Promises for Women Detailed",
+          "description": "Full details of women-centric policies including safety corridors, entrepreneurship grants, and equal pay mandates."
+        },
+        {
+          "id": "ai-ministry-proposal",
+          "date": "2026-04-01",
+          "title": "Ministry of AI Proposed",
+          "description": "India's first state-level Ministry of Artificial Intelligence announced, focusing on governance efficiency and public service delivery."
+        }
+      ],
+      "speeches": [
+        {
+          "title": "Manifesto Launch Speech",
+          "url": "https://www.youtube.com/results?search_query=vijay+tvk+manifesto+launch+2026",
+          "themes": ["Women Empowerment", "Technology", "Good Governance"]
+        }
+      ]
+    },
+    {
+      "id": "campaign-trail",
+      "date": "2026-04-15",
+      "title": "Campaign Blitz — 39 Districts in 30 Days",
+      "type": "minor",
+      "icon": "map-pin",
+      "category": "campaign",
+      "description": "Vijay embarks on an unprecedented campaign trail covering all 39 districts of Tamil Nadu, holding public meetings and roadshows.",
+      "subEvents": [
+        {
+          "id": "perambur-campaign",
+          "date": "2026-04-18",
+          "title": "Perambur Constituency Campaign",
+          "description": "Vijay intensifies campaigning in his home constituency of Perambur, challenging the sitting DMK MLA."
+        },
+        {
+          "id": "delta-tour",
+          "date": "2026-04-20",
+          "title": "Delta Districts Farmers' Promise",
+          "description": "Vijay promises complete farm loan waiver and modernized irrigation across the Cauvery Delta."
+        },
+        {
+          "id": "chennai-roadshow",
+          "date": "2026-04-25",
+          "title": "Chennai Mega Roadshow",
+          "description": "A 15-km roadshow through Chennai brings the city to a standstill, drawing comparisons to MGR's era."
+        }
+      ],
+      "speeches": []
+    },
+    {
+      "id": "election-day",
+      "date": "2026-05-01",
+      "title": "Tamil Nadu Votes — Election Day",
+      "type": "major",
+      "icon": "vote",
+      "category": "election",
+      "description": "Tamil Nadu goes to polls with a record 78.2% voter turnout. Exit polls predict a tight contest between TVK, DMK, and AIADMK.",
+      "significance": "The high voter turnout, especially among first-time voters and urban youth, is attributed to TVK's mobilization efforts.",
+      "subEvents": [
+        {
+          "id": "vijay-votes",
+          "date": "2026-05-01",
+          "title": "Vijay Casts His Vote in Perambur",
+          "description": "Vijay arrives at his polling booth in Perambur early morning, accompanied by his family."
+        },
+        {
+          "id": "record-turnout",
+          "date": "2026-05-01",
+          "title": "Record 78.2% Turnout",
+          "description": "Tamil Nadu witnesses its highest voter turnout in two decades."
+        }
+      ],
+      "speeches": []
+    },
+    {
+      "id": "election-victory",
+      "date": "2026-05-04",
+      "title": "Historic Victory — TVK Wins 108 Seats",
+      "type": "major",
+      "icon": "trophy",
+      "category": "election",
+      "description": "Tamilaga Vettri Kazhagam emerges as the single largest party with 108 seats in the 234-member Tamil Nadu Legislative Assembly. DMK finishes second with 59 seats. AIADMK is reduced to 42 seats. TVK secures a comfortable majority with allied support.",
+      "significance": "TVK becomes the first new political party to win power in Tamil Nadu since AIADMK in 1977. Vijay becomes the third actor-turned-CM after MGR and Jayalalithaa.",
+      "subEvents": [
+        {
+          "id": "perambur-victory",
+          "date": "2026-05-04",
+          "title": "The Perambur Victory",
+          "description": "Vijay defeats the sitting DMK MLA in Perambur by a margin of over 42,000 votes, the highest margin in the constituency's history.",
+          "highlight": true
+        },
+        {
+          "id": "dmk-concedes",
+          "date": "2026-05-04",
+          "title": "DMK Concedes Defeat",
+          "description": "DMK President M.K. Stalin concedes defeat and congratulates Vijay, acknowledging the people's mandate."
+        },
+        {
+          "id": "victory-celebration",
+          "date": "2026-05-04",
+          "title": "Victory Celebrations Across TN",
+          "description": "Spontaneous celebrations erupt across Tamil Nadu as TVK supporters celebrate the historic verdict."
+        },
+        {
+          "id": "national-reaction",
+          "date": "2026-05-04",
+          "title": "National Leaders React",
+          "description": "PM Modi, Rahul Gandhi, and leaders across the political spectrum congratulate Vijay on TVK's victory."
+        }
+      ],
+      "speeches": [
+        {
+          "title": "Victory Address to the People",
+          "url": "https://www.youtube.com/results?search_query=vijay+election+victory+speech+2026",
+          "themes": ["Social Justice", "People's Mandate", "Anti-Corruption"]
+        }
+      ]
+    },
+    {
+      "id": "governor-meeting",
+      "date": "2026-05-05",
+      "title": "Vijay Meets Governor — Stakes Claim to Form Government",
+      "type": "major",
+      "icon": "landmark",
+      "category": "government-formation",
+      "description": "C. Joseph Vijay meets Tamil Nadu Governor Rajendra Vishwanath Arlekar at the Raj Bhavan to formally stake claim to form the government, presenting letters of support from allied MLAs. He also holds key meetings with allied leaders to finalize the coalition framework.",
+      "significance": "This marks the formal beginning of the TVK government formation process.",
+      "subEvents": [
+        {
+          "id": "alliance-letters",
+          "date": "2026-05-05",
+          "title": "Allied Parties Submit Support Letters",
+          "description": "TVK's alliance partners submit their letters of support to the Governor, confirming a comfortable majority."
+        },
+        {
+          "id": "governor-invitation",
+          "date": "2026-05-05",
+          "title": "Governor Invites Vijay to Form Government",
+          "description": "After verifying the letters of support, Governor Arlekar invites Vijay to form the next government of Tamil Nadu."
+        },
+        {
+          "id": "meeting-allies",
+          "date": "2026-05-05",
+          "title": "Vijay Meets Allied Leaders",
+          "description": "CM-designate Vijay meets with leaders of PMK, VCK, and MDMK to discuss cabinet allocation and the Common Minimum Programme."
+        }
+      ],
+      "speeches": [
+        {
+          "title": "Statement After Meeting Governor",
+          "url": "https://www.youtube.com/results?search_query=vijay+governor+meeting+2026",
+          "themes": ["Democracy", "People's Trust", "Good Governance"]
+        }
+      ]
+    }
+  ]
+}

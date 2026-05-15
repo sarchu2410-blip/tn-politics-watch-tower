@@ -1,0 +1,142 @@
+{
+  "stanceChecks": [
+    {
+      "id": "stance-1",
+      "topic": "Ministry of Artificial Intelligence",
+      "tvkPolicy": {
+        "title": "Create India's First State-Level AI Ministry",
+        "summary": "TVK proposes a dedicated Ministry of AI with ₹2,000 Cr budget to transform governance, healthcare, agriculture, and public services through AI.",
+        "source": "TVK Manifesto 2026"
+      },
+      "opposition": {
+        "party": "DMK",
+        "leader": "M.K. Stalin",
+        "response": "Calls it a 'publicity stunt' and argues that existing IT department can handle AI initiatives. DMK proposes integrating AI into existing Digital Tamil Nadu framework.",
+        "source": "Stalin press conference, May 2026"
+      },
+      "category": "Technology"
+    },
+    {
+      "id": "stance-2",
+      "topic": "Women's Safety Corridors",
+      "tvkPolicy": {
+        "title": "39-District Women's Safety Corridor Network",
+        "summary": "CCTV-monitored safety corridors with emergency response booths and dedicated patrolling in every district.",
+        "source": "TVK Manifesto — 13 Promises"
+      },
+      "opposition": {
+        "party": "AIADMK",
+        "leader": "Edappadi K. Palaniswami",
+        "response": "AIADMK claims their Amma Safety Zones scheme was the original model. EPS accuses TVK of repackaging existing infrastructure.",
+        "source": "EPS rally speech, April 2026"
+      },
+      "category": "Women's Safety"
+    },
+    {
+      "id": "stance-3",
+      "topic": "Farm Loan Waiver",
+      "tvkPolicy": {
+        "title": "Complete Farm Loan Waiver for Delta Farmers",
+        "summary": "100% waiver of agricultural loans up to ₹5 lakh for farmers in the Cauvery Delta region, with phased expansion to other districts.",
+        "source": "Vijay's Delta Tour Speech"
+      },
+      "opposition": {
+        "party": "DMK",
+        "leader": "M.K. Stalin",
+        "response": "DMK warns this will burden state finances and proposes targeted support through crop insurance and MSP guarantees instead of blanket waivers.",
+        "source": "DMK Shadow Budget 2026"
+      },
+      "category": "Agriculture"
+    },
+    {
+      "id": "stance-4",
+      "topic": "Anti-Corruption Ombudsman",
+      "tvkPolicy": {
+        "title": "Independent Anti-Corruption Ombudsman",
+        "summary": "Create a Lokayukta-style independent body with suo moto powers to investigate corruption at all levels of government.",
+        "source": "TVK Manifesto 2026"
+      },
+      "opposition": {
+        "party": "BJP",
+        "leader": "K. Annamalai",
+        "response": "BJP questions why TVK didn't support the central Lokpal bill earlier. Annamalai says the proposal lacks enforcement teeth and is meant to target political opponents.",
+        "source": "Annamalai TV interview, April 2026"
+      },
+      "category": "Governance"
+    },
+    {
+      "id": "stance-5",
+      "topic": "Free Public Transport for Women",
+      "tvkPolicy": {
+        "title": "Free Bus Travel for All Women",
+        "summary": "All government bus services to be free for women across Tamil Nadu with an estimated ₹2,200 Cr annual allocation.",
+        "source": "TVK Manifesto — 13 Promises"
+      },
+      "opposition": {
+        "party": "DMK",
+        "leader": "M.K. Stalin",
+        "response": "DMK notes they already implemented free bus travel for women and accuses TVK of claiming credit for a DMK-initiated scheme. Demands TVK acknowledge the original policy.",
+        "source": "DMK press release, April 2026"
+      },
+      "category": "Transport"
+    },
+    {
+      "id": "stance-6",
+      "topic": "NEET Exemption Push",
+      "tvkPolicy": {
+        "title": "Renewed Push for NEET Exemption",
+        "summary": "TVK promises to pursue legal and legislative channels to secure permanent NEET exemption for Tamil Nadu, including a potential ordinance route.",
+        "source": "TVK Manifesto 2026"
+      },
+      "opposition": {
+        "party": "NTK",
+        "leader": "Seeman",
+        "response": "Seeman demands immediate ordinance on day one and calls TVK's approach too cautious. NTK insists on outright defiance of central mandates if needed.",
+        "source": "Seeman rally, April 2026"
+      },
+      "category": "Education"
+    }
+  ],
+  "oppositionParties": [
+    {
+      "id": "dmk",
+      "name": "DMK",
+      "fullName": "Dravida Munnetra Kazhagam",
+      "leader": "M.K. Stalin",
+      "seats": 59,
+      "role": "Principal Opposition / Shadow Cabinet",
+      "color": "#E31E24",
+      "keywords": ["Stalin", "DMK", "Udhayanidhi", "Dravida"]
+    },
+    {
+      "id": "aiadmk",
+      "name": "AIADMK",
+      "fullName": "All India Anna Dravida Munnetra Kazhagam",
+      "leader": "Edappadi K. Palaniswami",
+      "seats": 42,
+      "role": "Opposition",
+      "color": "#006B3F",
+      "keywords": ["EPS", "AIADMK", "Palaniswami", "Edappadi"]
+    },
+    {
+      "id": "bjp",
+      "name": "BJP",
+      "fullName": "Bharatiya Janata Party",
+      "leader": "K. Annamalai",
+      "seats": 8,
+      "role": "Opposition",
+      "color": "#FF9933",
+      "keywords": ["Annamalai", "BJP", "Modi", "Bharatiya"]
+    },
+    {
+      "id": "ntk",
+      "name": "NTK",
+      "fullName": "Naam Tamilar Katchi",
+      "leader": "Seeman",
+      "seats": 5,
+      "role": "Opposition",
+      "color": "#8B0000",
+      "keywords": ["Seeman", "NTK", "Naam Tamilar"]
+    }
+  ]
+}

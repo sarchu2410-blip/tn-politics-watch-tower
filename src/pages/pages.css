@@ -1,0 +1,190 @@
+/* ── Dashboard Hero Banner ────────────────────────────────── */
+.hero-banner {
+  background: linear-gradient(135deg, rgba(99,102,241,0.12) 0%, rgba(139,92,246,0.08) 50%, rgba(16,185,129,0.06) 100%);
+  border: 1px solid rgba(99,102,241,0.2);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 24px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-banner::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(99,102,241,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-cm-badge {
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--accent); background: rgba(99,102,241,0.15);
+  padding: 4px 12px; border-radius: 999px; display: inline-flex;
+  margin-bottom: 8px;
+}
+.hero-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem; font-weight: 800;
+  background: linear-gradient(135deg, #f1f5f9, #6366f1);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+}
+.hero-party { font-size: 0.85rem; color: var(--text-muted); margin-top: 4px; margin-bottom: 20px; }
+.hero-stats-row { display: flex; gap: 20px; }
+.hero-stat { text-align: center; }
+.hero-stat-value { font-size: 1.6rem; font-weight: 800; font-family: 'Space Grotesk', sans-serif; color: var(--text-primary); }
+.hero-stat-label { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+
+/* Mandate ring */
+.mandate-ring { position: relative; display: flex; align-items: center; justify-content: center; }
+.mandate-label {
+  position: absolute; text-align: center;
+}
+.mandate-pct { font-size: 1.3rem; font-weight: 800; font-family: 'Space Grotesk', sans-serif; color: var(--accent); }
+.mandate-sub { font-size: 0.62rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* ── Refresh button ───────────────────────────────────────── */
+.refresh-btn {
+  background: var(--bg-card2); border: 1px solid var(--border);
+  color: var(--text-secondary); border-radius: 8px;
+  padding: 8px 10px; cursor: pointer; display: flex; align-items: center;
+  transition: all 0.2s;
+}
+.refresh-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ── CM Watch banner ──────────────────────────────────────── */
+.cm-watch-banner {
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(135deg, rgba(245,158,11,0.1), rgba(249,115,22,0.06));
+  border: 1px solid rgba(245,158,11,0.2);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 1.5rem;
+}
+.cm-watch-badge {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 1px;
+  color: var(--gold);
+}
+.news-card-highlight { border-left: 3px solid var(--gold); }
+
+/* ── Search Input ─────────────────────────────────────────── */
+.search-input {
+  flex: 1; min-width: 200px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); color: var(--text-primary);
+  padding: 9px 16px; font-size: 0.875rem;
+  outline: none; transition: border-color 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+.search-input:focus { border-color: var(--accent); }
+.search-input::placeholder { color: var(--text-muted); }
+
+/* ── Timeline ─────────────────────────────────────────────── */
+.timeline-container {
+  position: relative;
+  padding: 0 0 2rem;
+}
+.timeline-container::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0; bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--border), var(--accent), var(--border), transparent);
+  transform: translateX(-50%);
+}
+.timeline-item {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: calc(50% + 32px);
+  padding-bottom: 28px;
+  position: relative;
+}
+.timeline-item.right {
+  justify-content: flex-start;
+  padding-right: 0;
+  padding-left: calc(50% + 32px);
+}
+.timeline-dot {
+  position: absolute;
+  left: calc(50% - 7px);
+  top: 8px;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-base);
+  z-index: 1;
+}
+.timeline-year {
+  position: absolute;
+  left: calc(50% - 40px);
+  top: 5px;
+  width: 80px;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  z-index: 2;
+  margin-top: -20px;
+}
+.timeline-item .timeline-year { left: calc(50% + 18px); text-align: left; }
+.timeline-item.right .timeline-year { left: auto; right: calc(50% + 18px); text-align: right; }
+.timeline-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  max-width: 380px;
+  transition: all 0.2s;
+}
+.timeline-card:hover { border-color: var(--border-light); box-shadow: var(--shadow); }
+.timeline-era-badge {
+  display: inline-block;
+  font-size: 0.65rem; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase;
+  padding: 2px 8px; border-radius: 999px; margin-bottom: 4px;
+}
+.timeline-party-badge {
+  font-size: 0.72rem; color: var(--text-muted); margin-bottom: 6px; font-weight: 500;
+}
+.timeline-title { font-weight: 700; font-size: 0.9rem; color: var(--text-primary); margin-bottom: 6px; }
+.timeline-desc { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.5; }
+
+@media (max-width: 768px) {
+  .timeline-container::before { left: 20px; }
+  .timeline-item, .timeline-item.right {
+    justify-content: flex-start;
+    padding-left: 52px;
+    padding-right: 0;
+  }
+  .timeline-dot { left: 13px; }
+  .timeline-year, .timeline-item .timeline-year, .timeline-item.right .timeline-year {
+    left: 42px; right: auto; text-align: left; top: 0;
+  }
+  .timeline-card { max-width: 100%; }
+}
+
+/* ── Vote Buttons ─────────────────────────────────────────── */
+.vote-btn {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.8rem; font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+.vote-btn:hover {
+  background: rgba(255,255,255,0.08);
+  border-color: var(--vote-color, var(--accent));
+  color: var(--vote-color, var(--accent));
+}
+
+/* ── Audit card ───────────────────────────────────────────── */
+.audit-card { transition: all 0.2s; }
+.audit-card:hover { border-color: var(--border-light); }
