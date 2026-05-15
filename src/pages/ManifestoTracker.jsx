@@ -19,7 +19,8 @@ export default function ManifestoTracker({ refreshKey }) {
 
   useEffect(() => {
     setLoading(true);
-    fetch('http://localhost:3001/api/promises')
+    const API_BASE = import.meta.env.VITE_API_URL || '/api';
+    fetch(`${API_BASE}/promises`)
       .then(r => r.json())
       .then(d => { setPromises(d || []); setLoading(false); })
       .catch(() => setLoading(false));

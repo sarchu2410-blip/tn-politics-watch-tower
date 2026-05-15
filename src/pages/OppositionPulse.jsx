@@ -113,8 +113,8 @@ export default function OppositionPulse() {
                   </p>
                   <div className="news-card-meta">
                     <span className="news-source">{article.source}</span>
-                    <span className="news-time">{timeAgo(article.publishedAt)}</span>
-                    {article.factCheckFlag && (
+                    <span className="news-time">{timeAgo(article.pub_date)}</span>
+                    {article.fact_check_flag && (
                       <span className="fact-check-flag"><AlertTriangle size={10} /> Fact Check</span>
                     )}
                   </div>

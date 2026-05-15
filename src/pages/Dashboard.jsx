@@ -14,9 +14,10 @@ export default function Dashboard() {
 
   const load = () => {
     setLoading(true);
+    const API_BASE = import.meta.env.VITE_API_URL || '/api';
     Promise.all([
-      fetch('http://localhost:3001/api/stats').then(r => r.json()),
-      fetch('http://localhost:3001/api/promises').then(r => r.json()),
+      fetch(`${API_BASE}/stats`).then(r => r.json()),
+      fetch(`${API_BASE}/promises`).then(r => r.json()),
     ]).then(([s, p]) => {
       setStats(s);
       setPromises(p);

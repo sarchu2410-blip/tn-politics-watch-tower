@@ -57,7 +57,7 @@ export default function ArticleReader({ article, onClose }) {
         {/* Top bar */}
         <div className="reader-topbar">
           <div className="reader-source-badge">
-            {article.sourceType === 'reddit' ? '🟠' : '📰'} {article.source}
+            {article.source_type === 'reddit' ? '🟠' : '📰'} {article.source}
           </div>
           <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
             <a href={article.link} target="_blank" rel="noopener noreferrer"
@@ -192,3 +192,4 @@ export default function ArticleReader({ article, onClose }) {
     </div>
   );
 }
+

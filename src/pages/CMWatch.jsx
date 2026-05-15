@@ -71,16 +71,16 @@ export default function VerifiedNewsHub() {
             <div key={article.id} className="glass-card news-card" onClick={() => setSelectedArticle(article)} style={{ position: 'relative', overflow: 'hidden' }}>
               
               {/* Breaking Flag */}
-              {article.isBreaking && (
+              {article.is_breaking && (
                 <div style={{ background: 'var(--danger)', color: '#fff', fontSize: '0.65rem', fontWeight: 700, padding: '4px 8px', textTransform: 'uppercase', letterSpacing: '1px', display: 'inline-block', marginBottom: '8px', borderRadius: '4px' }}>
                   Breaking
                 </div>
               )}
 
               {/* Rumor vs Reality Badge */}
-              {article.rumorFlag && (
+              {article.rumor_flag && (
                 <div style={{ background: 'rgba(234, 179, 8, 0.1)', color: 'var(--warning)', border: '1px solid var(--warning)', fontSize: '0.65rem', fontWeight: 700, padding: '4px 8px', display: 'flex', alignItems: 'center', gap: '4px', marginBottom: '8px', borderRadius: '4px' }}>
-                  <AlertTriangle size={12} /> {article.rumorFlag}
+                  <AlertTriangle size={12} /> {article.rumor_flag}
                 </div>
               )}
 
@@ -95,22 +95,22 @@ export default function VerifiedNewsHub() {
                 <span style={{ fontWeight: 600, color: 'var(--text-primary)' }}>{article.source}</span>
                 
                 <span style={{ background: 'var(--bg-elevated)', padding: '2px 6px', borderRadius: '4px', fontSize: '0.65rem', color: 'var(--text-secondary)' }}>
-                  {article.sourceTag}
+                  {article.source_tag}
                 </span>
 
                 <span style={{ display: 'flex', alignItems: 'center', gap: '4px', color: 'var(--text-muted)' }}>
-                  <Clock size={10} /> {timeAgo(article.publishedAt)}
+                  <Clock size={10} /> {timeAgo(article.pub_date)}
                 </span>
               </div>
 
               {/* Verification & Fact Check Badges */}
               <div style={{ display: 'flex', gap: '8px' }}>
-                {article.isVerified && (
+                {article.is_verified && (
                   <span style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.7rem', color: 'var(--success)', background: 'rgba(34, 197, 94, 0.1)', padding: '4px 8px', borderRadius: '12px', fontWeight: 600 }}>
                     <ShieldCheck size={12} /> Verified by 2+ Sources
                   </span>
                 )}
-                {article.hasFactCheckFlag && (
+                {article.fact_check_flag && (
                   <span style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.7rem', color: '#f87171', background: 'rgba(248, 113, 113, 0.1)', padding: '4px 8px', borderRadius: '12px', fontWeight: 600 }}>
                     <AlertTriangle size={12} /> Fact Check Note
                   </span>
