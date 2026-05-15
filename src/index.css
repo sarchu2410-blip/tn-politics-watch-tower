@@ -136,9 +136,11 @@ input:focus, select:focus { border-color: var(--gold-500); outline: none; }
   background: linear-gradient(180deg, rgba(10,10,18,0.95) 0%, rgba(10,10,18,0.99) 100%);
   backdrop-filter: blur(20px);
   border-top: 1px solid var(--border-subtle);
-  padding: 6px 8px 10px;
-  display: flex; justify-content: space-around;
+  padding: 6px 4px 10px;
+  display: flex; justify-content: flex-start;
+  overflow-x: auto; -ms-overflow-style: none; scrollbar-width: none;
 }
+.bottom-nav::-webkit-scrollbar { display: none; }
 .nav-item {
   display: flex; flex-direction: column; align-items: center; gap: 3px;
   padding: 6px 10px; border-radius: var(--radius-sm);

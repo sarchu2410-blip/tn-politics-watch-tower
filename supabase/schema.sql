@@ -58,6 +58,15 @@ CREATE TABLE public.audit_votes (
     created_at TIMESTAMPTZ DEFAULT NOW()
 );
 
+-- 6. Reports (for Safe Harbor compliance)
+CREATE TABLE public.reports (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    article_id UUID REFERENCES public.articles(id) ON DELETE CASCADE,
+    reason TEXT NOT NULL,
+    details TEXT,
+    created_at TIMESTAMPTZ DEFAULT NOW()
+);
+
 -- Indexes for performance
 CREATE INDEX idx_articles_pub_date ON public.articles(pub_date DESC);
 CREATE INDEX idx_articles_source ON public.articles(source);

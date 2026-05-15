@@ -7,6 +7,7 @@ export default function OppositionPulse() {
   const [partyFilter, setPartyFilter] = useState(null);
   const [showStance, setShowStance] = useState(true);
   const [selectedArticle, setSelectedArticle] = useState(null);
+  const [reportArticle, setReportArticle] = useState(null);
   const { data: oppData, loading: oppLoading } = useApi('/opposition', {
     params: partyFilter ? { party: partyFilter } : {}
   });
@@ -131,4 +132,6 @@ export default function OppositionPulse() {
       )}
     </div>
   );
+}
+
 }

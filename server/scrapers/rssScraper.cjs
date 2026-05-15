@@ -203,6 +203,11 @@ const SENTIMENT_REPLACEMENTS = [
   [/\bdestroyed\b/gi, 'refuted'], [/\bhumiliated\b/gi, 'confronted'],
   [/\bcrushed\b/gi, 'defeated'], [/\bexposed\b/gi, 'revealed'],
   [/\bwar of words\b/gi, 'exchange of statements'],
+  [/\bbetrayed\b/gi, 'departed from'], [/\bshameful\b/gi, 'disputed'],
+  [/\btreachery\b/gi, 'policy shift'], [/\bdictatorial\b/gi, 'centralized'],
+  [/\bfascist\b/gi, 'stringent'], [/\bcorrupt\b/gi, 'under scrutiny'],
+  [/\bscandal\b/gi, 'controversy'], [/\blies\b/gi, 'unverified claims'],
+  [/\bfake\b/gi, 'disputed'], [/\bincompetent\b/gi, 'challenged'],
 ];
 
 function neutralizeSentiment(text) {

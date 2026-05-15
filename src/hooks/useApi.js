@@ -37,6 +37,15 @@ export async function postVote(itemId, vote) {
   return res.json();
 }
 
+export async function postReport(articleId, reason, details) {
+  const res = await fetch(`${API_BASE}/report`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ articleId, reason, details }),
+  });
+  return res.json();
+}
+
 export async function refreshData() {
   const res = await fetch(`${API_BASE}/refresh`, { method: 'POST' });
   return res.json();

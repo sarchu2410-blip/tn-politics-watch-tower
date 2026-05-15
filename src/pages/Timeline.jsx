@@ -109,19 +109,28 @@ export default function Timeline() {
                       {/* Speeches */}
                       {milestone.speeches?.length > 0 && milestone.speeches.map((speech, i) => (
                         <div key={i} style={{ marginTop: '12px' }}>
-                          <a href={speech.url} target="_blank" rel="noopener noreferrer" className="speech-btn">
-                            <Play size={14} /> View Speech: {speech.title}
-                          </a>
+                          <VideoEmbed url={speech.url} title={speech.title} />
                           {speech.themes?.length > 0 && (
                             <div className="speech-themes">
                               {speech.themes.map((theme, j) => (
-                                <span key={j} className="theme-tag">{theme}</span>
+                                <span key={j} className={`theme-tag ${theme.toLowerCase().includes('tvk') ? 'active' : ''}`}>{theme}</span>
                               ))}
                             </div>
                           )}
                         </div>
                       ))}
                     </>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
+>
                   )}
                 </div>
               </div>

@@ -234,6 +234,21 @@ app.post('/api/audit/vote', async (req, res) => {
   }
 });
 
+app.post('/api/report', async (req, res) => {
+  const { articleId, reason, details } = req.body;
+  try {
+    const { error } = await supabase.from('reports').insert({
+      article_id: articleId,
+      reason,
+      details
+    });
+    if (error) throw error;
+    res.json({ success: true });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
 app.get('/api/article', async (req, res) => {
   const { url } = req.query;
   if (!url) return res.status(400).json({ error: 'URL is required' });

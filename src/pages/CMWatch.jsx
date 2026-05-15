@@ -8,6 +8,7 @@ export default function VerifiedNewsHub() {
   const [category, setCategory] = useState('all');
   const [language, setLanguage] = useState('EN');
   const [selectedArticle, setSelectedArticle] = useState(null);
+  const [reportArticle, setReportArticle] = useState(null);
   
   const { data: newsData, loading: newsLoading } = useApi('/cm-watch');
 
@@ -123,6 +124,26 @@ export default function VerifiedNewsHub() {
 
       {selectedArticle && (
         <ArticleReader article={selectedArticle} onClose={() => setSelectedArticle(null)} />
+      )}
+    </div>
+  );
+}
+ color: 'var(--text-muted)', display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.7rem' }}
+                >
+                  <Flag size={12} /> Report
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {selectedArticle && (
+        <ArticleReader article={selectedArticle} onClose={() => setSelectedArticle(null)} />
+      )}
+
+      {reportArticle && (
+        <ReportModal article={reportArticle} onClose={() => setReportArticle(null)} />
       )}
     </div>
   );
